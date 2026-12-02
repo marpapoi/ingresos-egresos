@@ -2,6 +2,8 @@
 
 Aplicación sencilla para registrar **ingresos y egresos** por categoría y fecha, ver tu **balance** y una **gráfica de pastel**. Funciona en PC y en celular.
 
+👉 **Úsala aquí:** https://mis-finanzas-ingresos-egresos.streamlit.app
+
 ## Qué incluye
 
 - Registro de ingresos y egresos con monto, categoría, fecha y descripción.
