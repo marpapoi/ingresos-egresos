@@ -63,7 +63,7 @@ comprobó que el respaldo permite unirlos sin perder información:
    $300; balance de $3,500.
    ![App local](evidencia/01-local-movimientos.jpeg)
 2. **Exportar respaldo** desde los Ajustes de la app local.
-   ![Exportar](evidencia/02-local-exportar.png)
+   ![Exportar](evidencia/02-local-exportar.jpeg)
    ![Archivo de respaldo](evidencia/03-archivo-respaldo.jpeg)
 3. **App publicada en Streamlit**, con datos distintos: un ingreso de negocio de
    $6,794 y un gasto de salud de $468; balance de $6,326.
