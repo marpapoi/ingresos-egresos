@@ -77,7 +77,7 @@ comprobó que el respaldo permite unirlos sin perder información:
    ![Gráfica de pastel](evidencia/07-grafica-pastel.jpeg)
 
 Las pruebas se hicieron en Chrome de escritorio (Windows) y en un celular
-IPhone 15, donde se abrió la versión publicada y se
+IPhone 15 y Oppo a58, donde se abrió la versión publicada y se
 importó un respaldo exportado desde la PC.
 
 ## Conclusiones
