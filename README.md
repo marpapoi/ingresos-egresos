@@ -64,10 +64,10 @@ comprobó que el respaldo permite unirlos sin perder información:
    ![App local](evidencia/01-local-movimientos.jpeg)
 2. **Exportar respaldo** desde los Ajustes de la app local.
    ![Exportar](evidencia/02-local-exportar.jpeg)
-   ![Archivo de respaldo](evidencia/03-archivo-respaldo.jpeg)
+   ![Archivo de respaldo](evidencia/03-archivo-respaldo.jpeg.jpeg)
 3. **App publicada en Streamlit**, con datos distintos: un ingreso de negocio de
    $6,794 y un gasto de salud de $468; balance de $6,326.
-   ![Antes de importar](evidencia/04-streamlit-antes.jpeg.jpeg)
+   ![Antes de importar](evidencia/04-streamlit-antes.jpeg)
 4. **Importar y combinar** el respaldo en la app publicada.
    ![Importar](evidencia/05-streamlit-importar.jpeg)
 5. **Resultado:** 4 movimientos, ingresos de $10,594, egresos de $768 y balance
