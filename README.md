@@ -1,45 +1,33 @@
-# 💗 Mis Finanzas · Ingresos y Egresos
+### Fiananzas, ingresos y egresos
 
-Aplicación sencilla para registrar **ingresos y egresos** por categoría y fecha, ver tu **balance** y una **gráfica de pastel**. Funciona en PC y en celular.
+## Resumen
+Este documento describe el desarrollo de "Mis Finanzas", una aplicación web para
+registrar ingresos y egresos por categoría y fecha, calcular el balance de un
+periodo y visualizar la distribución del dinero con gráficas de pastel. La
+aplicación se implementó como una página única (HTML + JavaScript) y se publicó
+en Streamlit Community Cloud mediante una envoltura en Python. Los datos se
+guardan en el navegador de cada usuario. Se presentan el problema, los
+objetivos, la solución con su evidencia, las conclusiones y los pasos para
+reproducir el proyecto.
 
-👉 **Úsala aquí:** https://mis-finanzas-ingresos-egresos.streamlit.app
+## Introducción
 
-## Qué incluye
+### Problema
+Llevar el control de los ingresos y egresos personales suele hacerse de forma
+desordenada (notas, memoria, hojas sueltas), lo que dificulta saber en qué se
+gasta el dinero y cuál es el balance real de cada mes. Además, muchas
+herramientas existentes exigen crear una cuenta o enviar los datos financieros
+a un servidor, lo que no siempre es deseable.
 
-- Registro de ingresos y egresos con monto, categoría, fecha y descripción.
-- Categorías propias: crear, renombrar y eliminar.
-- Balance del periodo (por mes, por año, todo o rango de fechas).
-- Gráfica de pastel: *Ingresos vs Egresos*, *Egresos por categoría* e *Ingresos por categoría*.
-- Lista de movimientos con filtros, búsqueda, edición y "Deshacer" al borrar.
-- Respaldo: exportar/importar (`.json`) y exportar a Excel (`.csv`).
+### Objetivos
+**Objetivo general:** Desarrollar una aplicación accesible desde PC y celular
+que permita registrar y analizar ingresos y egresos personales.
 
-## ¿Dónde se guardan los datos?
-
-En el **navegador de cada dispositivo** (`localStorage`). No se envían a ningún servidor, ni siquiera cuando la app está publicada en Streamlit.
-Para pasar tus datos de la PC al celular: **Ajustes → Exportar respaldo** y luego **Importar y combinar** en el otro dispositivo.
-
-## Cómo usarla
-
-### Sin instalar nada
-Abre `index.html` con Chrome, Edge, Firefox o Safari.
-
-### Con Streamlit (local)
-```bash
-pip install -r requirements.txt
-streamlit run app.py
-```
-
-### Publicada en Streamlit Community Cloud
-1. Entra a [share.streamlit.io](https://share.streamlit.io) con tu cuenta de GitHub.
-2. **Create app → Deploy a public app from GitHub**.
-3. Elige este repositorio, rama `main` y archivo principal `app.py`.
-4. **Deploy**.
-
-## Archivos
-
-| Archivo | Para qué sirve |
-|---|---|
-| `index.html` | La aplicación completa (HTML + JavaScript, sin dependencias). |
-| `app.py` | Envoltura de Streamlit que muestra `index.html` a pantalla completa. |
-| `requirements.txt` | Dependencias de Python para Streamlit. |
-| `.streamlit/config.toml` | Tema rosa de Streamlit. |
+**Objetivos particulares:**
+1. Permitir registrar movimientos con monto, categoría, fecha y descripción.
+2. Permitir crear, renombrar y eliminar categorías propias.
+3. Calcular el balance por mes, año, rango de fechas o total.
+4. Visualizar los datos con gráficas de pastel (ingresos vs. egresos y
+   desglose por categoría).
+5. Garantizar la privacidad y la portabilidad de los datos (almacenamiento
+   local, exportación e importación de respaldos).
