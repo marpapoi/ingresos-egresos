@@ -67,7 +67,7 @@ comprobó que el respaldo permite unirlos sin perder información:
    ![Archivo de respaldo](evidencia/03-archivo-respaldo.jpeg)
 3. **App publicada en Streamlit**, con datos distintos: un ingreso de negocio de
    $6,794 y un gasto de salud de $468; balance de $6,326.
-   ![Antes de importar](evidencia/04-streamlit-antes.jpeg)
+   ![Antes de importar](evidencia/04-streamlit-antes.jpeg.jpeg)
 4. **Importar y combinar** el respaldo en la app publicada.
    ![Importar](evidencia/05-streamlit-importar.jpeg)
 5. **Resultado:** 4 movimientos, ingresos de $10,594, egresos de $768 y balance
