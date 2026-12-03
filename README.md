@@ -61,20 +61,20 @@ comprobó que el respaldo permite unirlos sin perder información:
 
 1. **App local:** se registraron un salario de $3,800 y un gasto en ropa de
    $300; balance de $3,500.
-   ![App local](evidencia/01-local-movimientos.png)
+   ![App local](evidencia/01-local-movimientos.jpeg)
 2. **Exportar respaldo** desde los Ajustes de la app local.
    ![Exportar](evidencia/02-local-exportar.png)
-   ![Archivo de respaldo](evidencia/03-archivo-respaldo.png)
+   ![Archivo de respaldo](evidencia/03-archivo-respaldo.jpeg)
 3. **App publicada en Streamlit**, con datos distintos: un ingreso de negocio de
    $6,794 y un gasto de salud de $468; balance de $6,326.
-   ![Antes de importar](evidencia/04-streamlit-antes.png)
+   ![Antes de importar](evidencia/04-streamlit-antes.jpeg)
 4. **Importar y combinar** el respaldo en la app publicada.
-   ![Importar](evidencia/05-streamlit-importar.png)
+   ![Importar](evidencia/05-streamlit-importar.jpeg)
 5. **Resultado:** 4 movimientos, ingresos de $10,594, egresos de $768 y balance
    de $9,826, que coincide con la suma de ambos conjuntos ($3,500 + $6,326).
-   ![Después de importar](evidencia/06-streamlit-despues.png)
+   ![Después de importar](evidencia/06-streamlit-despues.jpeg)
 6. **Gráfica de pastel** con los datos combinados: egresos 7 % e ingresos 93 %.
-   ![Gráfica de pastel](evidencia/07-grafica-pastel.png)
+   ![Gráfica de pastel](evidencia/07-grafica-pastel.jpeg)
 
 Las pruebas se hicieron en Chrome de escritorio (Windows) y en un celular
 IPhone 15, donde se abrió la versión publicada y se
@@ -120,8 +120,8 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 Streamlit abrirá la app en `http://localhost:8501`.
-![Ejecución local](evidencia/08-terminal-streamlit-local.png)
-![App en localhost](evidencia/09-streamlit-local.png)
+![Ejecución local](evidencia/08-terminal-streamlit-local.jpeg)
+![App en localhost](evidencia/09-streamlit-local.jpeg)
 
 **Opción 3: ya publicada**
 https://mis-finanzas-ingresos-egresos.streamlit.app
