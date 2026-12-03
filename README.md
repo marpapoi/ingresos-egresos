@@ -76,8 +76,9 @@ comprobó que el respaldo permite unirlos sin perder información:
 6. **Gráfica de pastel** con los datos combinados: egresos 7 % e ingresos 93 %.
    ![Gráfica de pastel](evidencia/07-grafica-pastel.png)
 
-Las pruebas se hicieron en Chrome de escritorio. [Si también la probaste en
-celular, indícalo aquí.]
+Las pruebas se hicieron en Chrome de escritorio (Windows) y en un celular
+IPhone 15, donde se abrió la versión publicada y se
+importó un respaldo exportado desde la PC.
 
 ## Conclusiones
 
@@ -119,6 +120,8 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 Streamlit abrirá la app en `http://localhost:8501`.
+![Ejecución local](evidencia/08-terminal-streamlit-local.png)
+![App en localhost](evidencia/09-streamlit-local.png)
 
 **Opción 3: ya publicada**
 https://mis-finanzas-ingresos-egresos.streamlit.app
