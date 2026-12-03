@@ -96,8 +96,6 @@ publicada.
   solo archivo, a cambio de calcular manualmente los ángulos y la interacción.
 - Streamlit se utilizó únicamente como contenedor de publicación; la lógica
   de la aplicación no depende de él.
-- [Trabajo futuro: sincronización automática entre dispositivos, presupuestos
-  por categoría, gráficas por mes. Deja las que te parezcan reales.]
 
 ## Reproducibilidad
 
